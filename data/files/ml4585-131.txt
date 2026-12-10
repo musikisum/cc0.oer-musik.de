@@ -1,7 +1,0 @@
-﻿ml4585 A1 Adagio ma non troppo e molto espressivo.mp3
-ml4585 A2 Allegro molto vivace.mp3
-ml4585 A3 Allegro moderato.mp3
-ml4585 A4 Andante ma non troppo e molto cantabile.mp3
-ml4585 A5 Presto.mp3
-ml4585 A6 Adagio quasi un poco andante.mp3
-ml4585 A7 Allegro.mp3

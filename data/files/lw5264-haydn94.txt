@@ -1,7 +1,0 @@
-﻿lw5264 A1a Adagio cantabile.mp3
-lw5264 A1b Vivace assai.mp3
-lw5264 A2 Andante.mp3
-lw5264 B1a Menuett (Allegro molto).mp3
-lw5264 B1b Trio.mp3
-lw5264 B1c Menuett (da capo).mp3
-lw5264 B2 Finale (Allegro di molto).mp3

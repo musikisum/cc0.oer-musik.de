@@ -1,6 +1,0 @@
-﻿lw50054 A1 Allegro assai.mp3
-lw50054 A2 Adagio.mp3
-lw50054 B1a Menuett.mp3
-lw50054 B1b Trio.mp3
-lw50054 B1c Menuett (da capo).mp3
-lw50054 B2 Presto - Adagio.mp3

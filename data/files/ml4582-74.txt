@@ -1,5 +1,0 @@
-﻿ml4582 A1a Adagio.mp3
-ml4582 A1b Allegro.mp3
-ml4582 A2 Adagio ma non troppo.mp3
-ml4582 A3 Presto – attacca.mp3
-ml4582 A4 Allegretto con Variazioni.mp3

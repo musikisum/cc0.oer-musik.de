@@ -1,6 +1,0 @@
-﻿ap13012 A1 Ouvertüre.mp3
-ap13012 B1 Bourrée.mp3
-ap13012 B2 La Paix (Largo Alla Siziliana).mp3
-ap13012 B3 La Réjouissance.mp3
-ap13012 B4 Menuett I.mp3
-ap13012 B5 Menuett II.mp3

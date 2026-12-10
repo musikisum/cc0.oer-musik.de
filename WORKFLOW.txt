@@ -14,8 +14,8 @@ git commit -m "Beschreibung"
 git push
 → Cloudflare Pages baut und deployed automatisch (ca. 1-2 Minuten)
 
-AUDIO-LINKS AKTUALISIEREN (sobald IMSLP-Mapping vorliegt)
-----------------------------------------------------------
-- JSON-Dateien in data/json/ anpassen (hmtLink.url)
-- node generate.js
-- git add / commit / push
+HINWEIS
+-------
+Die Aufnahmen sind nach openmusic.academy umgezogen.
+Startseite und alle unbekannten URLs (404.html) zeigen einen Umzugshinweis
+mit 10-Sekunden-Countdown. Ziel-URL: NEW_URL in generate.js.

@@ -1,4 +1,0 @@
-﻿600001008 A1 Allegro ma non troppo, un poco maestoso.mp3
-600001008 A2 Molto vivace - Presto.mp3
-600001008 A3 Adagio molto e cantabile - Andante moderato.mp3
-600001008 A5 Finale, Finale Presto - Allegro assai - Allegro assai vivace (alla marcia) - Andante maestoso - Adagio ma non troppo ma divoto - Allegro energico e sempre ben marcato - Allegro ma non tanto - Presto.mp3

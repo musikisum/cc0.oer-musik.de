@@ -1,7 +1,0 @@
-﻿lpm18168 A1a Adagio, ma non troppo.mp3
-lpm18168 A1b Allegro.mp3
-lpm18168 A2 Presto.mp3
-lpm18168 A3 Andante con moto ma non troppo.mp3
-lpm18168 B1 A Danza Tedesca - Allegro Assai.mp3
-lpm18168 B2 Cavatina - Adagio molto espressivo.mp3
-lpm18168 B3 Finale Allegro.mp3

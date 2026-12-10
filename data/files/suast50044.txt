@@ -1,7 +1,0 @@
-﻿suast50044 A1 Adagio ma non troppo e molto espressivo.mp3
-suast50044 A2 Allegro molto vivace.mp3
-suast50044 A3 Allegro moderato.mp3
-suast50044 A4 Andante ma non troppo e molto cantabile.mp3
-suast50044 B1 Presto.mp3
-suast50044 B2 Adagio quasi un poco andante.mp3
-suast50044 B3 Allegro.mp3

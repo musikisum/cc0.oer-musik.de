@@ -1,4 +1,0 @@
-﻿lpm1811x A1 Allegro moderato.mp3
-lpm1811x C1 Adagio, Sehr feierlich und langsam - Moderato.mp3
-lpm1811x D1 Scherzo, Sehr schnell - Trio, Etwas langsamer.mp3
-lpm1811x B1 Finale, Bewegt doch nicht schnell.mp3

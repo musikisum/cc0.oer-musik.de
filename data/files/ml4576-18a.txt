@@ -1,4 +1,0 @@
-﻿ml4576 A1 Allegro con brio.mp3
-ml4576 A2 Adagio affettuoso ed appassionato.mp3
-ml4576 A3 Scherzo. Allegro molto.mp3
-ml4576 A4 Allegro.mp3

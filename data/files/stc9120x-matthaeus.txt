@@ -1,9 +1,0 @@
-﻿stc9120x A1 Erster Teil 1 (Kap. 26, 1-10).mp3
-stc9120x B1 Erster Teil 2 (Kap. 26, 11-23).mp3
-stc9120x C1 Erster Teil 3 (Kap. 26, 24-32).mp3
-stc9120x D1 Erster Teil 4 (Kap. 26, 33-35).mp3
-stc9120x D2 Zweiter Teil 1 (Kap. 27, 36-39).mp3
-stc9120x E1 Zweiter Teil 2 (Kap. 26, 40-51).mp3
-stc9120x F1 Zweiter Teil 3 (Kap. 27, 52-61).mp3
-stc9120x G1 Zweiter Teil 4 (Kap. 27, 62-72).mp3
-stc9120x H1 Zweiter Teil 5 (Kap. 27, 73-78).mp3

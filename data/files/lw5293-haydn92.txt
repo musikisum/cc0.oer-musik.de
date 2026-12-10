@@ -1,7 +1,0 @@
-﻿lw5239 A1a Adagio.mp3
-lw5239 A1b Allegro spirituoso.mp3
-lw5239 A2 Adagio cantabile.mp3
-lw5239 B1a Menuett.mp3
-lw5239 B1b Trio.mp3
-lw5239 B1c Menuett (da capo).mp3
-lw5239 B2 Finale - Presto.mp3

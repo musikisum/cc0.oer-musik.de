@@ -1,7 +1,0 @@
-﻿lw5280 A1a Adagio.mp3
-lw5280 A1b Allegro.mp3
-lw5280 A2 Largo.mp3
-lw5280 B1a Menuett.mp3
-lw5280 B1b Trio.mp3
-lw5280 B1c Menuett (da capo).mp3
-lw5280 B2 Finale - Allgro con spirito.mp3
