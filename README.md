@@ -1,5 +1,8 @@
 # cc0.oer-musik.de
 
-![cc0.oer-musik.de](https://bitbucket.org/musikisum/cc0.oer-musik.de/raw/master/Screenshot.png)
+Die Public-Domain-Musik von cc0.oer-musik.de ist umgezogen nach
+[openmusic.academy](https://openmusic.academy/docs/ffFZaRznQdyoYVVPUEZR2b/public-domain-musik).
 
-Relaunch of the cc0.oer-musik.de website based on gatsby for providing classical public domain music.
+Diese Seite zeigt nur noch einen Umzugshinweis mit Countdown und Weiterleitung sowie das Impressum.
+`node generate.js` erzeugt sie in `dist/`; Cloudflare Pages baut und veröffentlicht sie bei jedem Push.
+Weiterleitungen alter Adressen stehen in `generate.js` (`_redirects`). Details: `WORKFLOW.txt`.

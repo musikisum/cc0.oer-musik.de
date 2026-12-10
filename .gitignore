@@ -5,6 +5,4 @@ dist/
 .DS_Store
 
 # Tool-Caches
-.cache/
 .claude/
-node_modules/
